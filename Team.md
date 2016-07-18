@@ -20,28 +20,28 @@ Alternatively, could be a long page with table of contents.
 This would be accomplised by adding anchors to the headers, and linking there from the table of contents:
 
 ```
-1. <a href="#headername">Header</a>
+1. <a href="#header">Header</a>
 
-<a name="headername" />
 ## Header
 ```
 
+The anchor link is created by Github automatically:
+
+* cast to lowercase
+* space replaced by `-`
+* special characters are removed
 
 ## Contents
 
 1. <a href="#joining">Joining</a>
-  1. <a href="#eventnotifier">Basick Tool Setup & Tips</a>
-1. <a href="#howtouse">Taking Leave</a>
-1. <a href="#fridayhacks">Friday Hacks</a>
+  1. <a href="#basic-tool-setup--tips">Basick Tool Setup & Tips</a>
+1. <a href="#taking-leave">Taking Leave</a>
+1. <a href="#friday-hacks">Friday Hacks</a>
 
-<a name="joining" />
 ## Joining
 
-<a name="basictools" />
 ### Basic Tool Setup & Tips
 
-<a name="takingleave" />
 ## Taking Leave
 
-<a name="fridayhacks" />
 ## Friday Hacks
